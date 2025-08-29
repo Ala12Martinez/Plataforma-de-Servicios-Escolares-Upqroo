@@ -1,0 +1,54 @@
+{
+  "compilerOptions": {
+    /* Target JavaScript version */
+    "target": "ES2020",
+    
+    /* Library settings */
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    
+    /* Module system */
+    "module": "ESNext",
+    
+    /* Enables stricter type-checking options */
+    "strict": false,
+    
+    /* Specify module resolution strategy */
+    "moduleResolution": "node",
+    
+    /* Enable synthetic default imports for compatibility with ES6 modules */
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+
+    /* JSX and React specific settings */
+    "jsx": "react-jsx",
+    
+    /* Skips type checking for all declaration files */
+    "skipLibCheck": true,
+    
+    /* Allows importing modules with ".ts" and ".tsx" extensions */
+    "allowImportingTsExtensions": true,
+    
+    /* Ensures that only the files needed are included */
+    "isolatedModules": true,
+    
+    /* Source maps for easier debugging */
+    "sourceMap": true,
+    
+    /* Does not emit outputs, useful for development with Vite */
+    "noEmit": true,
+    
+    /* Detects module types based on file extensions */
+    "moduleDetection": "force",
+
+    /* Enforce unused variables and parameters checks */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    
+    /* Prevents fallthrough cases in switch statements */
+    "noFallthroughCasesInSwitch": true
+  },
+
+  "include": ["src", "vite.config.ts", "jest.config.ts", "__mocks__"],
+
+  "exclude": ["node_modules", "dist", "coverage"]
+}
